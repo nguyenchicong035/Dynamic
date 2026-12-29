@@ -1,0 +1,142 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using System.Text;
+using _003CPrivateImplementationDetails_003E_007B21CCCEB4_002DC4DA_002D4984_002D95B4_002DE35B943FEBE5_007D;
+
+namespace CBoard.Windows.Core.Share;
+
+public sealed class PhotoCode(Uri Url, DateTimeOffset ExpiresAt) : IEquatable<PhotoCode>
+{
+	[CompilerGenerated]
+	private readonly Uri m_A;
+
+	[CompilerGenerated]
+	private readonly DateTimeOffset m_A;
+
+	[CompilerGenerated]
+	private Type EqualityContract
+	{
+		[CompilerGenerated]
+		get
+		{
+			return typeof(PhotoCode);
+		}
+	}
+
+	public Uri Url
+	{
+		[CompilerGenerated]
+		get
+		{
+			return this.Url;
+		}
+		[CompilerGenerated]
+		init
+		{
+			this.Url = value;
+		}
+	}
+
+	public DateTimeOffset ExpiresAt
+	{
+		[CompilerGenerated]
+		get
+		{
+			return this.m_A;
+		}
+		[CompilerGenerated]
+		init
+		{
+			this.m_A = value;
+		}
+	}
+
+	public PhotoCode(Uri Url, DateTimeOffset ExpiresAt)
+	{
+		this.m_A = Url;
+		this.m_A = ExpiresAt;
+		base._002Ector();
+	}
+
+	[CompilerGenerated]
+	public override string ToString()
+	{
+		StringBuilder stringBuilder = new StringBuilder();
+		stringBuilder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.DR());
+		stringBuilder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.aW());
+		if (A(stringBuilder))
+		{
+			stringBuilder.Append(' ');
+		}
+		stringBuilder.Append('}');
+		return stringBuilder.ToString();
+	}
+
+	[CompilerGenerated]
+	private bool A(StringBuilder P_0)
+	{
+		RuntimeHelpers.EnsureSufficientExecutionStack();
+		P_0.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.De());
+		P_0.Append(Url);
+		P_0.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.Dd());
+		P_0.Append(ExpiresAt.ToString());
+		return true;
+	}
+
+	[CompilerGenerated]
+	public static bool operator !=(PhotoCode? left, PhotoCode? right)
+	{
+		return !(left == right);
+	}
+
+	[CompilerGenerated]
+	public static bool operator ==(PhotoCode? left, PhotoCode? right)
+	{
+		if ((object)left != right)
+		{
+			return left?.Equals(right) ?? false;
+		}
+		return true;
+	}
+
+	[CompilerGenerated]
+	public override int GetHashCode()
+	{
+		return (EqualityComparer<Type>.Default.GetHashCode(EqualityContract) * -1521134295 + EqualityComparer<Uri>.Default.GetHashCode(this.Url)) * -1521134295 + EqualityComparer<DateTimeOffset>.Default.GetHashCode(this.m_A);
+	}
+
+	[CompilerGenerated]
+	public override bool Equals(object? obj)
+	{
+		return Equals(obj as PhotoCode);
+	}
+
+	[CompilerGenerated]
+	public bool Equals(PhotoCode? other)
+	{
+		if ((object)this != other)
+		{
+			if ((object)other != null && EqualityContract == other.EqualityContract && EqualityComparer<Uri>.Default.Equals(this.Url, other.Url))
+			{
+				return EqualityComparer<DateTimeOffset>.Default.Equals(this.m_A, other.m_A);
+			}
+			return false;
+		}
+		return true;
+	}
+
+	[CompilerGenerated]
+	private PhotoCode(PhotoCode original)
+	{
+		this.m_A = original.m_A;
+		this.m_A = original.m_A;
+	}
+
+	[CompilerGenerated]
+	public void Deconstruct(out Uri Url, out DateTimeOffset ExpiresAt)
+	{
+		Url = this.Url;
+		ExpiresAt = this.ExpiresAt;
+	}
+}

@@ -1,0 +1,15 @@
+.vs/
+.idea/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.pfx
+*.p12
+*.key
+*.pem
+.env
+.env.*
+*.log
+/extract/
+/tools/patcher/

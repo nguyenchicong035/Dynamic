@@ -1,0 +1,52 @@
+[
+  {
+    "version": "2.0.0",
+    "slides": true,
+    "items": [
+      {
+        "video": "WhatsNew/wn-agent-{lang}.mp4",
+        "title": {
+          "en": "Answer your AI agents from your phone",
+          "vi": "Trả lời AI agent từ điện thoại"
+        },
+        "body": {
+          "en": "Claude Code, Codex or Antigravity asks for something: allow it once, deny it, or pick an answer, wherever you are.",
+          "vi": "Claude Code, Codex hay Antigravity xin làm gì: cho phép một lần, từ chối hoặc chọn câu trả lời, dù bạn ở đâu."
+        }
+      },
+      {
+        "video": "WhatsNew/wn-send-{lang}.mp4",
+        "title": {
+          "en": "Send files and text both ways",
+          "vi": "Gửi file và văn bản hai chiều"
+        },
+        "body": {
+          "en": "Between your phone and your PC, wherever you are.",
+          "vi": "Giữa điện thoại và PC, dù bạn ở đâu."
+        }
+      },
+      {
+        "video": "WhatsNew/wn-folders-{lang}.mp4",
+        "title": {
+          "en": "Open this PC’s folders",
+          "vi": "Mở thư mục của PC này"
+        },
+        "body": {
+          "en": "Browse the folders you share and download what you need.",
+          "vi": "Xem các thư mục bạn chia sẻ và tải về thứ bạn cần."
+        }
+      },
+      {
+        "stores": true,
+        "title": {
+          "en": "Get Ciiboard on your phone",
+          "vi": "Tải Ciiboard cho điện thoại"
+        },
+        "body": {
+          "en": "Scan with your phone’s camera.",
+          "vi": "Quét bằng camera điện thoại."
+        }
+      }
+    ]
+  }
+]

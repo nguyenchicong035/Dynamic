@@ -1,0 +1,126 @@
+using System.Runtime.CompilerServices;
+using System.Text;
+using _003CPrivateImplementationDetails_003E_007B21CCCEB4_002DC4DA_002D4984_002D95B4_002DE35B943FEBE5_007D;
+
+namespace CBoard.Windows.Core.Share;
+
+public sealed record PhoneInboxReady : FriendsMessage
+{
+	public string Id
+	{
+		[CompilerGenerated]
+		get
+		{
+			return this.A;
+		}
+		[CompilerGenerated]
+		init
+		{
+			this.A = value;
+		}
+	}
+
+	public string Device
+	{
+		[CompilerGenerated]
+		get
+		{
+			return a;
+		}
+		[CompilerGenerated]
+		init
+		{
+			a = value;
+		}
+	}
+
+	public string From
+	{
+		[CompilerGenerated]
+		get
+		{
+			return B;
+		}
+		[CompilerGenerated]
+		init
+		{
+			B = value;
+		}
+	}
+
+	public int Count
+	{
+		[CompilerGenerated]
+		get
+		{
+			return A;
+		}
+		[CompilerGenerated]
+		init
+		{
+			A = value;
+		}
+	}
+
+	[CompilerGenerated]
+	private readonly string A;
+
+	[CompilerGenerated]
+	private readonly string a;
+
+	[CompilerGenerated]
+	private readonly string B;
+
+	[CompilerGenerated]
+	private readonly int A;
+
+	public PhoneInboxReady(string Id, string Device, string From, int Count)
+	{
+		this.A = Id;
+		a = Device;
+		B = From;
+		A = Count;
+		base._002Ector();
+	}
+
+	[CompilerGenerated]
+	public override string ToString()
+	{
+		StringBuilder stringBuilder = new StringBuilder();
+		stringBuilder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.kS());
+		stringBuilder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.aW());
+		if (PrintMembers(stringBuilder))
+		{
+			stringBuilder.Append(' ');
+		}
+		stringBuilder.Append('}');
+		return stringBuilder.ToString();
+	}
+
+	[CompilerGenerated]
+	protected override bool PrintMembers(StringBuilder builder)
+	{
+		if (base.PrintMembers(builder))
+		{
+			builder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.iH());
+		}
+		builder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.Bv());
+		builder.Append((object?)Id);
+		builder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.ks());
+		builder.Append((object?)Device);
+		builder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.DH());
+		builder.Append((object?)From);
+		builder.Append(_44C7BB53_002DD18C_002D44B5_002DB53A_002DFE9514408060.du());
+		builder.Append(Count.ToString());
+		return true;
+	}
+
+	[CompilerGenerated]
+	public void Deconstruct(out string Id, out string Device, out string From, out int Count)
+	{
+		Id = this.Id;
+		Device = this.Device;
+		From = this.From;
+		Count = this.Count;
+	}
+}

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>cboard-hook</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp1.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="CBoard.Windows.Core">
+      <HintPath>extract/lib/app/CBoard.Windows.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>extract/lib/app/System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>extract/lib/app/System.Console.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Private.CoreLib">
+      <HintPath>extract/lib/app/System.Private.CoreLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

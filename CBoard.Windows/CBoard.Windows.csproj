@@ -1,0 +1,535 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>CBoard.Windows</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>netcoreapp1.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="assets/pets/sprig/laugh.png" />
+    <None Remove="office/jobsdrawer.baml" />
+    <None Remove="assets/skins/terraces.jpg" />
+    <None Remove="assets/pets/puff/pout.png" />
+    <None Remove="assets/pets/bear/cheer.png" />
+    <None Remove="assets/pets/sprig/starry.png" />
+    <None Remove="assets/pets/bear/sleepy.png" />
+    <None Remove="assets/pets/bear/pout.png" />
+    <None Remove="assets/pets/blush/cheer.png" />
+    <None Remove="island/foldercolumn.baml" />
+    <None Remove="island/receivedpreview.baml" />
+    <None Remove="assets/avatars/tiger.png" />
+    <None Remove="views/premiumbadge.baml" />
+    <None Remove="assets/garden/bg_premium_day.jpg" />
+    <None Remove="assets/skins/dawn.jpg" />
+    <None Remove="assets/pets/soot/love.png" />
+    <None Remove="views/avatarcropdialog.baml" />
+    <None Remove="assets/pets/puff/cry.png" />
+    <None Remove="assets/pets/soot/surprised.png" />
+    <None Remove="views/confirmdialog.baml" />
+    <None Remove="assets/pets/soot/cry.png" />
+    <None Remove="assets/avatars/horse.png" />
+    <None Remove="assets/applogo.png" />
+    <None Remove="island/remoteaskwindow.baml" />
+    <None Remove="assets/pets/bear/neutral.png" />
+    <None Remove="assets/pets/sprig/sleepy.png" />
+    <None Remove="assets/avatars/chicken-royal.png" />
+    <None Remove="assets/skins/sky.jpg" />
+    <None Remove="assets/garden/rose_wilt2.png" />
+    <None Remove="assets/garden/rose_wilt1.png" />
+    <None Remove="assets/garden/thirst.png" />
+    <None Remove="assets/avatars/buffalo.png" />
+    <None Remove="assets/garden/pots.png" />
+    <None Remove="assets/avatars/buffalo-royal.png" />
+    <None Remove="island/lanofferwindow.baml" />
+    <None Remove="assets/avatars/goat-royal.png" />
+    <None Remove="assets/incense/sheet_night.png" />
+    <None Remove="assets/pets/sprig/happy.png" />
+    <None Remove="views/remotedrivedialog.baml" />
+    <None Remove="assets/skins/candy.jpg" />
+    <None Remove="assets/pets/bear/starry.png" />
+    <None Remove="island/recordsetuppanel.baml" />
+    <None Remove="assets/pets/blush/love.png" />
+    <None Remove="assets/fonts/bevietnampro-semibold.ttf" />
+    <None Remove="assets/avatars/pig-royal.png" />
+    <None Remove="assets/pets/bear/happy.png" />
+    <None Remove="assets/garden/watering.png" />
+    <None Remove="assets/pets/blush/starry.png" />
+    <None Remove="island/quickpastewindow.baml" />
+    <None Remove="assets/pets/puff/starry.png" />
+    <None Remove="assets/garden/basic_stump.png" />
+    <None Remove="assets/incense/desk_day.png" />
+    <None Remove="views/remotepindialog.baml" />
+    <None Remove="assets/pets/sprig/cry.png" />
+    <None Remove="office/pdfworkspace.baml" />
+    <None Remove="assets/pets/puff/cheer.png" />
+    <None Remove="assets/avatars/dog-royal.png" />
+    <None Remove="assets/fonts/bevietnampro-extrabold.ttf" />
+    <None Remove="assets/skins/knight.jpg" />
+    <None Remove="assets/pets/soot/water.png" />
+    <None Remove="assets/skins/moon.jpg" />
+    <None Remove="assets/pets/puff/happy.png" />
+    <None Remove="island/cardstyles.baml" />
+    <None Remove="assets/pets/blush/surprised.png" />
+    <None Remove="assets/garden/pots_thirsty.png" />
+    <None Remove="office/diskfulldialog.baml" />
+    <None Remove="views/mainwindow.baml" />
+    <None Remove="assets/garden/basic_stages.png" />
+    <None Remove="assets/avatars/monkey.png" />
+    <None Remove="assets/antigravitymark.png" />
+    <None Remove="assets/popups.baml" />
+    <None Remove="office/pdfchangesdialog.baml" />
+    <None Remove="assets/avatars/horse-royal.png" />
+    <None Remove="assets/pets/bear/water.png" />
+    <None Remove="island/filesharewindow.baml" />
+    <None Remove="office/pdfpassworddialog.baml" />
+    <None Remove="island/petview.baml" />
+    <None Remove="office/pdftoolsscreen.baml" />
+    <None Remove="office/toolinvitedialog.baml" />
+    <None Remove="assets/skins/livery.jpg" />
+    <None Remove="assets/pets/sprig/water.png" />
+    <None Remove="assets/skins/crystal.jpg" />
+    <None Remove="assets/horizontalscroll.baml" />
+    <None Remove="office/toolshost.baml" />
+    <None Remove="assets/incense/sheet_day.png" />
+    <None Remove="assets/pets/bear/laugh.png" />
+    <None Remove="assets/pets/blush/water.png" />
+    <None Remove="assets/avatars/monkey-royal.png" />
+    <None Remove="office/toolshome.baml" />
+    <None Remove="island/photozoomwindow.baml" />
+    <None Remove="assets/avatars/dragon-royal.png" />
+    <None Remove="assets/avatars/mouse.png" />
+    <None Remove="assets/garden/peach_stages.png" />
+    <None Remove="assets/pets/soot/happy.png" />
+    <None Remove="assets/skins/grasp.jpg" />
+    <None Remove="assets/fonts/bevietnampro-medium.ttf" />
+    <None Remove="assets/garden/plot_empty.png" />
+    <None Remove="assets/incense/desk_night.png" />
+    <None Remove="assets/pets/puff/laugh.png" />
+    <None Remove="assets/pets/blush/sleepy.png" />
+    <None Remove="assets/garden/rose_stages.png" />
+    <None Remove="assets/fonts/bevietnampro-regular.ttf" />
+    <None Remove="assets/garden/rose_stump.png" />
+    <None Remove="assets/icons.baml" />
+    <None Remove="assets/pets/soot/pout.png" />
+    <None Remove="assets/skins/desert.jpg" />
+    <None Remove="office/toolsstyles.baml" />
+    <None Remove="assets/skins/warden.jpg" />
+    <None Remove="assets/pets/bear/cry.png" />
+    <None Remove="assets/garden/bg_day.jpg" />
+    <None Remove="island/uploadresultwindow.baml" />
+    <None Remove="assets/appicon.ico" />
+    <None Remove="assets/skins/neonkin.jpg" />
+    <None Remove="assets/skins/ronin.jpg" />
+    <None Remove="assets/pets/blush/happy.png" />
+    <None Remove="assets/pets/soot/sleepy.png" />
+    <None Remove="assets/pets/puff/neutral.png" />
+    <None Remove="island/hubpanel.baml" />
+    <None Remove="assets/avatars/pig.png" />
+    <None Remove="assets/pets/puff/love.png" />
+    <None Remove="assets/skins/wedge.jpg" />
+    <None Remove="assets/avatars/dog.png" />
+    <None Remove="assets/pets/sprig/love.png" />
+    <None Remove="assets/pets/bear/love.png" />
+    <None Remove="assets/avatars/mouse-royal.png" />
+    <None Remove="assets/premiumlogo.png" />
+    <None Remove="assets/garden/basic_wilt2.png" />
+    <None Remove="island/islandwindow.baml" />
+    <None Remove="assets/garden/basic_wilt1.png" />
+    <None Remove="assets/garden/pot_empty.png" />
+    <None Remove="notes/reminderwindow.baml" />
+    <None Remove="assets/pets/soot/starry.png" />
+    <None Remove="assets/pets/sprig/cheer.png" />
+    <None Remove="assets/skins/sentinel.jpg" />
+    <None Remove="assets/pets/blush/neutral.png" />
+    <None Remove="assets/pets/puff/water.png" />
+    <None Remove="island/receivedtext.baml" />
+    <None Remove="island/phonepanel.baml" />
+    <None Remove="notes/noteeditor.baml" />
+    <None Remove="assets/pets/soot/neutral.png" />
+    <None Remove="assets/pets/blush/laugh.png" />
+    <None Remove="island/islandstyles.baml" />
+    <None Remove="assets/garden/xmas_stump.png" />
+    <None Remove="assets/avatars/dragon.png" />
+    <None Remove="assets/pets/soot/cheer.png" />
+    <None Remove="assets/garden/peach_stump.png" />
+    <None Remove="assets/avatars/snake-royal.png" />
+    <None Remove="assets/garden/xmas_stages.png" />
+    <None Remove="screenshot/recipientpicker.baml" />
+    <None Remove="assets/applogolight.png" />
+    <None Remove="assets/avatars/cat-royal.png" />
+    <None Remove="office/topdfscreen.baml" />
+    <None Remove="views/onboardingwindow.baml" />
+    <None Remove="assets/avatars/cat.png" />
+    <None Remove="assets/pets/sprig/surprised.png" />
+    <None Remove="assets/buttons.baml" />
+    <None Remove="assets/pets/blush/cry.png" />
+    <None Remove="assets/skins/awakening.jpg" />
+    <None Remove="assets/garden/sparkle.png" />
+    <None Remove="assets/pets/sprig/neutral.png" />
+    <None Remove="assets/avatars/chicken.png" />
+    <None Remove="assets/pets/sprig/pout.png" />
+    <None Remove="assets/pets/puff/sleepy.png" />
+    <None Remove="assets/pets/bear/surprised.png" />
+    <None Remove="assets/garden/peach_wilt1.png" />
+    <None Remove="assets/garden/peach_wilt2.png" />
+    <None Remove="assets/fonts/bevietnampro-bold.ttf" />
+    <None Remove="assets/pets/puff/surprised.png" />
+    <None Remove="assets/avatars/goat.png" />
+    <None Remove="screenshot/captureoverlaywindow.baml" />
+    <None Remove="app.baml" />
+    <None Remove="assets/skins/elf.jpg" />
+    <None Remove="assets/pets/soot/laugh.png" />
+    <None Remove="assets/skins/forest.jpg" />
+    <None Remove="office/pdfworkspace.draw.baml" />
+    <None Remove="assets/avatars/snake.png" />
+    <None Remove="assets/pets/blush/pout.png" />
+    <None Remove="assets/avatars/tiger-royal.png" />
+    <None Remove="assets/skins/visor.jpg" />
+    <None Remove="assets/skins/stormblade.jpg" />
+    <None Remove="assets/garden/xmas_wilt2.png" />
+    <None Remove="assets/garden/xmas_wilt1.png" />
+    <None Remove="CBoard.Windows.App.Assets.WhatsNew.json" />
+    <EmbeddedResource Include="assets/pets/sprig/laugh.png" LogicalName="assets/pets/sprig/laugh.png" />
+    <EmbeddedResource Include="office/jobsdrawer.baml" LogicalName="office/jobsdrawer.baml" />
+    <EmbeddedResource Include="assets/skins/terraces.jpg" LogicalName="assets/skins/terraces.jpg" />
+    <EmbeddedResource Include="assets/pets/puff/pout.png" LogicalName="assets/pets/puff/pout.png" />
+    <EmbeddedResource Include="assets/pets/bear/cheer.png" LogicalName="assets/pets/bear/cheer.png" />
+    <EmbeddedResource Include="assets/pets/sprig/starry.png" LogicalName="assets/pets/sprig/starry.png" />
+    <EmbeddedResource Include="assets/pets/bear/sleepy.png" LogicalName="assets/pets/bear/sleepy.png" />
+    <EmbeddedResource Include="assets/pets/bear/pout.png" LogicalName="assets/pets/bear/pout.png" />
+    <EmbeddedResource Include="assets/pets/blush/cheer.png" LogicalName="assets/pets/blush/cheer.png" />
+    <EmbeddedResource Include="island/foldercolumn.baml" LogicalName="island/foldercolumn.baml" />
+    <EmbeddedResource Include="island/receivedpreview.baml" LogicalName="island/receivedpreview.baml" />
+    <EmbeddedResource Include="assets/avatars/tiger.png" LogicalName="assets/avatars/tiger.png" />
+    <EmbeddedResource Include="views/premiumbadge.baml" LogicalName="views/premiumbadge.baml" />
+    <EmbeddedResource Include="assets/garden/bg_premium_day.jpg" LogicalName="assets/garden/bg_premium_day.jpg" />
+    <EmbeddedResource Include="assets/skins/dawn.jpg" LogicalName="assets/skins/dawn.jpg" />
+    <EmbeddedResource Include="assets/pets/soot/love.png" LogicalName="assets/pets/soot/love.png" />
+    <EmbeddedResource Include="views/avatarcropdialog.baml" LogicalName="views/avatarcropdialog.baml" />
+    <EmbeddedResource Include="assets/pets/puff/cry.png" LogicalName="assets/pets/puff/cry.png" />
+    <EmbeddedResource Include="assets/pets/soot/surprised.png" LogicalName="assets/pets/soot/surprised.png" />
+    <EmbeddedResource Include="views/confirmdialog.baml" LogicalName="views/confirmdialog.baml" />
+    <EmbeddedResource Include="assets/pets/soot/cry.png" LogicalName="assets/pets/soot/cry.png" />
+    <EmbeddedResource Include="assets/avatars/horse.png" LogicalName="assets/avatars/horse.png" />
+    <EmbeddedResource Include="assets/applogo.png" LogicalName="assets/applogo.png" />
+    <EmbeddedResource Include="island/remoteaskwindow.baml" LogicalName="island/remoteaskwindow.baml" />
+    <EmbeddedResource Include="assets/pets/bear/neutral.png" LogicalName="assets/pets/bear/neutral.png" />
+    <EmbeddedResource Include="assets/pets/sprig/sleepy.png" LogicalName="assets/pets/sprig/sleepy.png" />
+    <EmbeddedResource Include="assets/avatars/chicken-royal.png" LogicalName="assets/avatars/chicken-royal.png" />
+    <EmbeddedResource Include="assets/skins/sky.jpg" LogicalName="assets/skins/sky.jpg" />
+    <EmbeddedResource Include="assets/garden/rose_wilt2.png" LogicalName="assets/garden/rose_wilt2.png" />
+    <EmbeddedResource Include="assets/garden/rose_wilt1.png" LogicalName="assets/garden/rose_wilt1.png" />
+    <EmbeddedResource Include="assets/garden/thirst.png" LogicalName="assets/garden/thirst.png" />
+    <EmbeddedResource Include="assets/avatars/buffalo.png" LogicalName="assets/avatars/buffalo.png" />
+    <EmbeddedResource Include="assets/garden/pots.png" LogicalName="assets/garden/pots.png" />
+    <EmbeddedResource Include="assets/avatars/buffalo-royal.png" LogicalName="assets/avatars/buffalo-royal.png" />
+    <EmbeddedResource Include="island/lanofferwindow.baml" LogicalName="island/lanofferwindow.baml" />
+    <EmbeddedResource Include="assets/avatars/goat-royal.png" LogicalName="assets/avatars/goat-royal.png" />
+    <EmbeddedResource Include="assets/incense/sheet_night.png" LogicalName="assets/incense/sheet_night.png" />
+    <EmbeddedResource Include="assets/pets/sprig/happy.png" LogicalName="assets/pets/sprig/happy.png" />
+    <EmbeddedResource Include="views/remotedrivedialog.baml" LogicalName="views/remotedrivedialog.baml" />
+    <EmbeddedResource Include="assets/skins/candy.jpg" LogicalName="assets/skins/candy.jpg" />
+    <EmbeddedResource Include="assets/pets/bear/starry.png" LogicalName="assets/pets/bear/starry.png" />
+    <EmbeddedResource Include="island/recordsetuppanel.baml" LogicalName="island/recordsetuppanel.baml" />
+    <EmbeddedResource Include="assets/pets/blush/love.png" LogicalName="assets/pets/blush/love.png" />
+    <EmbeddedResource Include="assets/fonts/bevietnampro-semibold.ttf" LogicalName="assets/fonts/bevietnampro-semibold.ttf" />
+    <EmbeddedResource Include="assets/avatars/pig-royal.png" LogicalName="assets/avatars/pig-royal.png" />
+    <EmbeddedResource Include="assets/pets/bear/happy.png" LogicalName="assets/pets/bear/happy.png" />
+    <EmbeddedResource Include="assets/garden/watering.png" LogicalName="assets/garden/watering.png" />
+    <EmbeddedResource Include="assets/pets/blush/starry.png" LogicalName="assets/pets/blush/starry.png" />
+    <EmbeddedResource Include="island/quickpastewindow.baml" LogicalName="island/quickpastewindow.baml" />
+    <EmbeddedResource Include="assets/pets/puff/starry.png" LogicalName="assets/pets/puff/starry.png" />
+    <EmbeddedResource Include="assets/garden/basic_stump.png" LogicalName="assets/garden/basic_stump.png" />
+    <EmbeddedResource Include="assets/incense/desk_day.png" LogicalName="assets/incense/desk_day.png" />
+    <EmbeddedResource Include="views/remotepindialog.baml" LogicalName="views/remotepindialog.baml" />
+    <EmbeddedResource Include="assets/pets/sprig/cry.png" LogicalName="assets/pets/sprig/cry.png" />
+    <EmbeddedResource Include="office/pdfworkspace.baml" LogicalName="office/pdfworkspace.baml" />
+    <EmbeddedResource Include="assets/pets/puff/cheer.png" LogicalName="assets/pets/puff/cheer.png" />
+    <EmbeddedResource Include="assets/avatars/dog-royal.png" LogicalName="assets/avatars/dog-royal.png" />
+    <EmbeddedResource Include="assets/fonts/bevietnampro-extrabold.ttf" LogicalName="assets/fonts/bevietnampro-extrabold.ttf" />
+    <EmbeddedResource Include="assets/skins/knight.jpg" LogicalName="assets/skins/knight.jpg" />
+    <EmbeddedResource Include="assets/pets/soot/water.png" LogicalName="assets/pets/soot/water.png" />
+    <EmbeddedResource Include="assets/skins/moon.jpg" LogicalName="assets/skins/moon.jpg" />
+    <EmbeddedResource Include="assets/pets/puff/happy.png" LogicalName="assets/pets/puff/happy.png" />
+    <EmbeddedResource Include="island/cardstyles.baml" LogicalName="island/cardstyles.baml" />
+    <EmbeddedResource Include="assets/pets/blush/surprised.png" LogicalName="assets/pets/blush/surprised.png" />
+    <EmbeddedResource Include="assets/garden/pots_thirsty.png" LogicalName="assets/garden/pots_thirsty.png" />
+    <EmbeddedResource Include="office/diskfulldialog.baml" LogicalName="office/diskfulldialog.baml" />
+    <EmbeddedResource Include="views/mainwindow.baml" LogicalName="views/mainwindow.baml" />
+    <EmbeddedResource Include="assets/garden/basic_stages.png" LogicalName="assets/garden/basic_stages.png" />
+    <EmbeddedResource Include="assets/avatars/monkey.png" LogicalName="assets/avatars/monkey.png" />
+    <EmbeddedResource Include="assets/antigravitymark.png" LogicalName="assets/antigravitymark.png" />
+    <EmbeddedResource Include="assets/popups.baml" LogicalName="assets/popups.baml" />
+    <EmbeddedResource Include="office/pdfchangesdialog.baml" LogicalName="office/pdfchangesdialog.baml" />
+    <EmbeddedResource Include="assets/avatars/horse-royal.png" LogicalName="assets/avatars/horse-royal.png" />
+    <EmbeddedResource Include="assets/pets/bear/water.png" LogicalName="assets/pets/bear/water.png" />
+    <EmbeddedResource Include="island/filesharewindow.baml" LogicalName="island/filesharewindow.baml" />
+    <EmbeddedResource Include="office/pdfpassworddialog.baml" LogicalName="office/pdfpassworddialog.baml" />
+    <EmbeddedResource Include="island/petview.baml" LogicalName="island/petview.baml" />
+    <EmbeddedResource Include="office/pdftoolsscreen.baml" LogicalName="office/pdftoolsscreen.baml" />
+    <EmbeddedResource Include="office/toolinvitedialog.baml" LogicalName="office/toolinvitedialog.baml" />
+    <EmbeddedResource Include="assets/skins/livery.jpg" LogicalName="assets/skins/livery.jpg" />
+    <EmbeddedResource Include="assets/pets/sprig/water.png" LogicalName="assets/pets/sprig/water.png" />
+    <EmbeddedResource Include="assets/skins/crystal.jpg" LogicalName="assets/skins/crystal.jpg" />
+    <EmbeddedResource Include="assets/horizontalscroll.baml" LogicalName="assets/horizontalscroll.baml" />
+    <EmbeddedResource Include="office/toolshost.baml" LogicalName="office/toolshost.baml" />
+    <EmbeddedResource Include="assets/incense/sheet_day.png" LogicalName="assets/incense/sheet_day.png" />
+    <EmbeddedResource Include="assets/pets/bear/laugh.png" LogicalName="assets/pets/bear/laugh.png" />
+    <EmbeddedResource Include="assets/pets/blush/water.png" LogicalName="assets/pets/blush/water.png" />
+    <EmbeddedResource Include="assets/avatars/monkey-royal.png" LogicalName="assets/avatars/monkey-royal.png" />
+    <EmbeddedResource Include="office/toolshome.baml" LogicalName="office/toolshome.baml" />
+    <EmbeddedResource Include="island/photozoomwindow.baml" LogicalName="island/photozoomwindow.baml" />
+    <EmbeddedResource Include="assets/avatars/dragon-royal.png" LogicalName="assets/avatars/dragon-royal.png" />
+    <EmbeddedResource Include="assets/avatars/mouse.png" LogicalName="assets/avatars/mouse.png" />
+    <EmbeddedResource Include="assets/garden/peach_stages.png" LogicalName="assets/garden/peach_stages.png" />
+    <EmbeddedResource Include="assets/pets/soot/happy.png" LogicalName="assets/pets/soot/happy.png" />
+    <EmbeddedResource Include="assets/skins/grasp.jpg" LogicalName="assets/skins/grasp.jpg" />
+    <EmbeddedResource Include="assets/fonts/bevietnampro-medium.ttf" LogicalName="assets/fonts/bevietnampro-medium.ttf" />
+    <EmbeddedResource Include="assets/garden/plot_empty.png" LogicalName="assets/garden/plot_empty.png" />
+    <EmbeddedResource Include="assets/incense/desk_night.png" LogicalName="assets/incense/desk_night.png" />
+    <EmbeddedResource Include="assets/pets/puff/laugh.png" LogicalName="assets/pets/puff/laugh.png" />
+    <EmbeddedResource Include="assets/pets/blush/sleepy.png" LogicalName="assets/pets/blush/sleepy.png" />
+    <EmbeddedResource Include="assets/garden/rose_stages.png" LogicalName="assets/garden/rose_stages.png" />
+    <EmbeddedResource Include="assets/fonts/bevietnampro-regular.ttf" LogicalName="assets/fonts/bevietnampro-regular.ttf" />
+    <EmbeddedResource Include="assets/garden/rose_stump.png" LogicalName="assets/garden/rose_stump.png" />
+    <EmbeddedResource Include="assets/icons.baml" LogicalName="assets/icons.baml" />
+    <EmbeddedResource Include="assets/pets/soot/pout.png" LogicalName="assets/pets/soot/pout.png" />
+    <EmbeddedResource Include="assets/skins/desert.jpg" LogicalName="assets/skins/desert.jpg" />
+    <EmbeddedResource Include="office/toolsstyles.baml" LogicalName="office/toolsstyles.baml" />
+    <EmbeddedResource Include="assets/skins/warden.jpg" LogicalName="assets/skins/warden.jpg" />
+    <EmbeddedResource Include="assets/pets/bear/cry.png" LogicalName="assets/pets/bear/cry.png" />
+    <EmbeddedResource Include="assets/garden/bg_day.jpg" LogicalName="assets/garden/bg_day.jpg" />
+    <EmbeddedResource Include="island/uploadresultwindow.baml" LogicalName="island/uploadresultwindow.baml" />
+    <EmbeddedResource Include="assets/appicon.ico" LogicalName="assets/appicon.ico" />
+    <EmbeddedResource Include="assets/skins/neonkin.jpg" LogicalName="assets/skins/neonkin.jpg" />
+    <EmbeddedResource Include="assets/skins/ronin.jpg" LogicalName="assets/skins/ronin.jpg" />
+    <EmbeddedResource Include="assets/pets/blush/happy.png" LogicalName="assets/pets/blush/happy.png" />
+    <EmbeddedResource Include="assets/pets/soot/sleepy.png" LogicalName="assets/pets/soot/sleepy.png" />
+    <EmbeddedResource Include="assets/pets/puff/neutral.png" LogicalName="assets/pets/puff/neutral.png" />
+    <EmbeddedResource Include="island/hubpanel.baml" LogicalName="island/hubpanel.baml" />
+    <EmbeddedResource Include="assets/avatars/pig.png" LogicalName="assets/avatars/pig.png" />
+    <EmbeddedResource Include="assets/pets/puff/love.png" LogicalName="assets/pets/puff/love.png" />
+    <EmbeddedResource Include="assets/skins/wedge.jpg" LogicalName="assets/skins/wedge.jpg" />
+    <EmbeddedResource Include="assets/avatars/dog.png" LogicalName="assets/avatars/dog.png" />
+    <EmbeddedResource Include="assets/pets/sprig/love.png" LogicalName="assets/pets/sprig/love.png" />
+    <EmbeddedResource Include="assets/pets/bear/love.png" LogicalName="assets/pets/bear/love.png" />
+    <EmbeddedResource Include="assets/avatars/mouse-royal.png" LogicalName="assets/avatars/mouse-royal.png" />
+    <EmbeddedResource Include="assets/premiumlogo.png" LogicalName="assets/premiumlogo.png" />
+    <EmbeddedResource Include="assets/garden/basic_wilt2.png" LogicalName="assets/garden/basic_wilt2.png" />
+    <EmbeddedResource Include="island/islandwindow.baml" LogicalName="island/islandwindow.baml" />
+    <EmbeddedResource Include="assets/garden/basic_wilt1.png" LogicalName="assets/garden/basic_wilt1.png" />
+    <EmbeddedResource Include="assets/garden/pot_empty.png" LogicalName="assets/garden/pot_empty.png" />
+    <EmbeddedResource Include="notes/reminderwindow.baml" LogicalName="notes/reminderwindow.baml" />
+    <EmbeddedResource Include="assets/pets/soot/starry.png" LogicalName="assets/pets/soot/starry.png" />
+    <EmbeddedResource Include="assets/pets/sprig/cheer.png" LogicalName="assets/pets/sprig/cheer.png" />
+    <EmbeddedResource Include="assets/skins/sentinel.jpg" LogicalName="assets/skins/sentinel.jpg" />
+    <EmbeddedResource Include="assets/pets/blush/neutral.png" LogicalName="assets/pets/blush/neutral.png" />
+    <EmbeddedResource Include="assets/pets/puff/water.png" LogicalName="assets/pets/puff/water.png" />
+    <EmbeddedResource Include="island/receivedtext.baml" LogicalName="island/receivedtext.baml" />
+    <EmbeddedResource Include="island/phonepanel.baml" LogicalName="island/phonepanel.baml" />
+    <EmbeddedResource Include="notes/noteeditor.baml" LogicalName="notes/noteeditor.baml" />
+    <EmbeddedResource Include="assets/pets/soot/neutral.png" LogicalName="assets/pets/soot/neutral.png" />
+    <EmbeddedResource Include="assets/pets/blush/laugh.png" LogicalName="assets/pets/blush/laugh.png" />
+    <EmbeddedResource Include="island/islandstyles.baml" LogicalName="island/islandstyles.baml" />
+    <EmbeddedResource Include="assets/garden/xmas_stump.png" LogicalName="assets/garden/xmas_stump.png" />
+    <EmbeddedResource Include="assets/avatars/dragon.png" LogicalName="assets/avatars/dragon.png" />
+    <EmbeddedResource Include="assets/pets/soot/cheer.png" LogicalName="assets/pets/soot/cheer.png" />
+    <EmbeddedResource Include="assets/garden/peach_stump.png" LogicalName="assets/garden/peach_stump.png" />
+    <EmbeddedResource Include="assets/avatars/snake-royal.png" LogicalName="assets/avatars/snake-royal.png" />
+    <EmbeddedResource Include="assets/garden/xmas_stages.png" LogicalName="assets/garden/xmas_stages.png" />
+    <EmbeddedResource Include="screenshot/recipientpicker.baml" LogicalName="screenshot/recipientpicker.baml" />
+    <EmbeddedResource Include="assets/applogolight.png" LogicalName="assets/applogolight.png" />
+    <EmbeddedResource Include="assets/avatars/cat-royal.png" LogicalName="assets/avatars/cat-royal.png" />
+    <EmbeddedResource Include="office/topdfscreen.baml" LogicalName="office/topdfscreen.baml" />
+    <EmbeddedResource Include="views/onboardingwindow.baml" LogicalName="views/onboardingwindow.baml" />
+    <EmbeddedResource Include="assets/avatars/cat.png" LogicalName="assets/avatars/cat.png" />
+    <EmbeddedResource Include="assets/pets/sprig/surprised.png" LogicalName="assets/pets/sprig/surprised.png" />
+    <EmbeddedResource Include="assets/buttons.baml" LogicalName="assets/buttons.baml" />
+    <EmbeddedResource Include="assets/pets/blush/cry.png" LogicalName="assets/pets/blush/cry.png" />
+    <EmbeddedResource Include="assets/skins/awakening.jpg" LogicalName="assets/skins/awakening.jpg" />
+    <EmbeddedResource Include="assets/garden/sparkle.png" LogicalName="assets/garden/sparkle.png" />
+    <EmbeddedResource Include="assets/pets/sprig/neutral.png" LogicalName="assets/pets/sprig/neutral.png" />
+    <EmbeddedResource Include="assets/avatars/chicken.png" LogicalName="assets/avatars/chicken.png" />
+    <EmbeddedResource Include="assets/pets/sprig/pout.png" LogicalName="assets/pets/sprig/pout.png" />
+    <EmbeddedResource Include="assets/pets/puff/sleepy.png" LogicalName="assets/pets/puff/sleepy.png" />
+    <EmbeddedResource Include="assets/pets/bear/surprised.png" LogicalName="assets/pets/bear/surprised.png" />
+    <EmbeddedResource Include="assets/garden/peach_wilt1.png" LogicalName="assets/garden/peach_wilt1.png" />
+    <EmbeddedResource Include="assets/garden/peach_wilt2.png" LogicalName="assets/garden/peach_wilt2.png" />
+    <EmbeddedResource Include="assets/fonts/bevietnampro-bold.ttf" LogicalName="assets/fonts/bevietnampro-bold.ttf" />
+    <EmbeddedResource Include="assets/pets/puff/surprised.png" LogicalName="assets/pets/puff/surprised.png" />
+    <EmbeddedResource Include="assets/avatars/goat.png" LogicalName="assets/avatars/goat.png" />
+    <EmbeddedResource Include="screenshot/captureoverlaywindow.baml" LogicalName="screenshot/captureoverlaywindow.baml" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+    <EmbeddedResource Include="assets/skins/elf.jpg" LogicalName="assets/skins/elf.jpg" />
+    <EmbeddedResource Include="assets/pets/soot/laugh.png" LogicalName="assets/pets/soot/laugh.png" />
+    <EmbeddedResource Include="assets/skins/forest.jpg" LogicalName="assets/skins/forest.jpg" />
+    <EmbeddedResource Include="office/pdfworkspace.draw.baml" LogicalName="office/pdfworkspace.draw.baml" />
+    <EmbeddedResource Include="assets/avatars/snake.png" LogicalName="assets/avatars/snake.png" />
+    <EmbeddedResource Include="assets/pets/blush/pout.png" LogicalName="assets/pets/blush/pout.png" />
+    <EmbeddedResource Include="assets/avatars/tiger-royal.png" LogicalName="assets/avatars/tiger-royal.png" />
+    <EmbeddedResource Include="assets/skins/visor.jpg" LogicalName="assets/skins/visor.jpg" />
+    <EmbeddedResource Include="assets/skins/stormblade.jpg" LogicalName="assets/skins/stormblade.jpg" />
+    <EmbeddedResource Include="assets/garden/xmas_wilt2.png" LogicalName="assets/garden/xmas_wilt2.png" />
+    <EmbeddedResource Include="assets/garden/xmas_wilt1.png" LogicalName="assets/garden/xmas_wilt1.png" />
+    <EmbeddedResource Include="CBoard.Windows.App.Assets.WhatsNew.json" LogicalName="CBoard.Windows.App.Assets.WhatsNew.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore">
+      <HintPath>extract/lib/app/PresentationCore.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>extract/lib/app/System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>extract/lib/app/System.Text.RegularExpressions.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase">
+      <HintPath>extract/lib/app/WindowsBase.dll</HintPath>
+    </Reference>
+    <Reference Include="CBoard.Windows.Core">
+      <HintPath>extract/lib/app/CBoard.Windows.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Velopack">
+      <HintPath>extract/lib/app/Velopack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.SystemEvents">
+      <HintPath>extract/lib/app/Microsoft.Win32.SystemEvents.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>extract/lib/app/System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.NetworkInformation">
+      <HintPath>extract/lib/app/System.Net.NetworkInformation.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>extract/lib/app/System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>extract/lib/app/System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>extract/lib/app/System.Drawing.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>extract/lib/app/System.ComponentModel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>extract/lib/app/System.Collections.Concurrent.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>extract/lib/app/System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Common">
+      <HintPath>extract/lib/app/System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>extract/lib/app/System.IO.Compression.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>extract/lib/app/System.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>extract/lib/app/System.ObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Core">
+      <HintPath>extract/lib/app/NAudio.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="NAudio.Wasapi">
+      <HintPath>extract/lib/app/NAudio.Wasapi.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry">
+      <HintPath>extract/lib/app/Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Windows.SDK.NET">
+      <HintPath>extract/lib/app/Microsoft.Windows.SDK.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="QRCoder">
+      <HintPath>extract/lib/app/QRCoder.dll</HintPath>
+    </Reference>
+    <Reference Include="CBoard.Windows.Office">
+      <HintPath>extract/lib/app/CBoard.Windows.Office.dll</HintPath>
+    </Reference>
+    <Reference Include="UIAutomationProvider">
+      <HintPath>extract/lib/app/UIAutomationProvider.dll</HintPath>
+    </Reference>
+    <Reference Include="UIAutomationTypes">
+      <HintPath>extract/lib/app/UIAutomationTypes.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography">
+      <HintPath>extract/lib/app/System.Security.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>extract/lib/app/DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>extract/lib/app/System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>extract/lib/app/Microsoft.Win32.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>extract/lib/app/System.Diagnostics.Process.dll</HintPath>
+    </Reference>
+    <Reference Include="UIAutomationClient">
+      <HintPath>extract/lib/app/UIAutomationClient.dll</HintPath>
+    </Reference>
+    <Reference Include="Sentry">
+      <HintPath>extract/lib/app/Sentry.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>extract/lib/app/System.Threading.Thread.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>extract/lib/app/System.Threading.ThreadPool.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipes">
+      <HintPath>extract/lib/app/System.IO.Pipes.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>extract/lib/app/System.Collections.Specialized.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>extract/lib/app/System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Packaging">
+      <HintPath>extract/lib/app/System.IO.Packaging.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>extract/lib/app/System.ComponentModel.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>extract/lib/app/System.ComponentModel.TypeConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Extensions">
+      <HintPath>extract/lib/app/System.Windows.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>extract/lib/app/System.Diagnostics.TraceSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>extract/lib/app/System.IO.Compression.ZipFile.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework">
+      <HintPath>extract/lib/app/DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>extract/lib/app/System.Xml.ReaderWriter.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows">
+      <HintPath>extract/lib/app/System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Private.CoreLib">
+      <HintPath>extract/lib/app/System.Private.CoreLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,125 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CBoard.Windows.Office</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp1.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="CBoard.Windows.Office.Fonts.BeVietnamPro-SemiBold.ttf" />
+    <EmbeddedResource Include="CBoard.Windows.Office.Fonts.BeVietnamPro-SemiBold.ttf" LogicalName="CBoard.Windows.Office.Fonts.BeVietnamPro-SemiBold.ttf" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>extract/lib/app/DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>extract/lib/app/System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework">
+      <HintPath>extract/lib/app/DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Pkcs">
+      <HintPath>extract/lib/app/System.Security.Cryptography.Pkcs.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography">
+      <HintPath>extract/lib/app/System.Security.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Formats.Asn1">
+      <HintPath>extract/lib/app/System.Formats.Asn1.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp">
+      <HintPath>extract/lib/app/PdfSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>extract/lib/app/System.Text.RegularExpressions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Windows.SDK.NET">
+      <HintPath>extract/lib/app/Microsoft.Windows.SDK.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>extract/lib/app/System.IO.Compression.dll</HintPath>
+    </Reference>
+    <Reference Include="PDFiumCore">
+      <HintPath>extract/lib/app/PDFiumCore.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>extract/lib/app/System.Drawing.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>extract/lib/app/System.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>extract/lib/app/System.Diagnostics.Process.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>extract/lib/app/Microsoft.Win32.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry">
+      <HintPath>extract/lib/app/Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader">
+      <HintPath>extract/lib/app/ExcelDataReader.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>extract/lib/app/System.Collections.Concurrent.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>extract/lib/app/System.Threading.Thread.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq.Expressions">
+      <HintPath>extract/lib/app/System.Linq.Expressions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>extract/lib/app/System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.Core">
+      <HintPath>extract/lib/app/Microsoft.VisualBasic.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>extract/lib/app/System.Xml.XDocument.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>extract/lib/app/System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>extract/lib/app/System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>extract/lib/app/System.Xml.ReaderWriter.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Packaging">
+      <HintPath>extract/lib/app/System.IO.Packaging.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Numerics">
+      <HintPath>extract/lib/app/System.Runtime.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>extract/lib/app/System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.CodePages">
+      <HintPath>extract/lib/app/System.Text.Encoding.CodePages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>extract/lib/app/System.Text.Encoding.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.Common">
+      <HintPath>extract/lib/app/System.Data.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>extract/lib/app/Microsoft.CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>extract/lib/app/System.ComponentModel.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Private.CoreLib">
+      <HintPath>extract/lib/app/System.Private.CoreLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
